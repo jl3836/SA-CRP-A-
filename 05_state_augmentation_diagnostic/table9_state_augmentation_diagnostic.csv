@@ -1,0 +1,5 @@
+Representation,Branch_at_v,Prefix_cost_to_v,Treatment_at_v,Complete_path_cost,Selected_path,Semantic_consistency
+Position-only hysteresis,"L-history, retained as v",16.2268,Retained,33.8338,Yes,No
+Position-only hysteresis,"H-history, also reaches v",20.9852,"Discarded at v",,No,No
+State-augmented hysteresis,"(v,L)",16.2268,"Retained independently",33.8338,No,Yes
+State-augmented hysteresis,"(v,H)",20.9852,"Retained independently",33.5778,Yes,Yes

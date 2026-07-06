@@ -1,0 +1,17 @@
+Copyright (c) 2026, the manuscript authors.
+
+This supplementary material is provided for peer review, academic inspection,
+and reproducibility of the manuscript experiments.
+
+Permission is granted to use, execute, and adapt the included source code and
+retained data artifacts for non-commercial research, teaching, and review
+purposes, provided that the manuscript and this supplementary package are cited
+where appropriate.
+
+Redistribution of third-party data, map-derived material, MATLAB itself, or any
+other external dependency is governed by the corresponding third-party terms.
+See `THIRD_PARTY_NOTICES.md`.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
